@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>King without spoilers</title>
+<meta name="claude:search" content="A dark, 1980s-horror-styled website for browsing Stephen King's novels without spoilers. A visitor searches, filters and sorts a shelf of illustrated paperback covers, opens a book for its facts, awards and a short premise, and can choose to reveal character and place names behind a warning. A book catalogue or fan library.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse Stephen King's books: when they came out, how long they are, the awards they won and how they begin. No spoilers.">
+<meta name="theme-color" content="#14060a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Gloock&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="list-view">
+  <header class="hero">
+    <svg class="scene" viewBox="0 0 1440 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b050c"/><stop offset=".5" stop-color="#5c0a16"/><stop offset=".82" stop-color="#b3201d"/><stop offset="1" stop-color="#d8472a"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ffb08a" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a3a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="moonfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9cf"/><stop offset="1" stop-color="#ff9a6b"/></linearGradient>
+        <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8472a" stop-opacity="0"/><stop offset="1" stop-color="#e5684a" stop-opacity=".42"/></linearGradient>
+        <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14060a" stop-opacity="0"/><stop offset="1" stop-color="#14060a"/></linearGradient>
+      </defs>
+      <path fill="url(#sky)" d="M0 0h1440v760H0z"/>
+      <circle cx="1085" cy="270" r="360" fill="url(#glow)"/>
+      <circle cx="1085" cy="270" r="158" fill="url(#moonfill)"/>
+      <g fill="#e8825c" opacity=".45"><ellipse cx="1040" cy="225" rx="34" ry="24"/><ellipse cx="1128" cy="310" rx="46" ry="30"/><circle cx="1140" cy="205" r="16"/><circle cx="1022" cy="318" r="18"/></g>
+      <!-- clouds: each layer is drawn twice, one width apart, so the drift never shows a gap -->
+      <g class="clouds far" fill="#4a0a14" opacity=".55"><g id="far-clouds"><path d="M60 150q30-26 74-18 34-34 88-18 44-18 78 8 50-6 78 24-160 14-318 4z"/><path d="M640 118q40-22 82-12 40-26 92-6 48-10 84 16-130 14-258 2z"/><path d="M1040 176q36-30 84-18 40-34 98-12 50-12 92 28-140 14-274 2z"/></g><use href="#far-clouds" x="-1440"/></g>
+      <g class="clouds near" fill="#2b0610" opacity=".72"><g id="near-clouds"><path d="M180 290q34-34 92-24 40-46 112-24 58-24 104 12 66-8 104 34-210 20-412 2z"/><path d="M860 232q50-34 112-20 54-46 126-18 64-18 112 18 50-2 84 24-220 18-434-4z"/><path d="M1160 372q40-26 90-16 44-30 104-8 40-6 70 22-140 14-264 2z"/></g><use href="#near-clouds" x="-1440"/></g>
+      <path fill="#7a1119" d="M0 560q180-70 380-34 200-66 420-8 220-60 640-10v252H0z"/>
+      <path fill="url(#fog)" d="M0 470h1440v170H0z"/>
+      <!-- the town -->
+      <g fill="#3d0811"><path d="M0 610h60v-34l28-22 28 22v34h40v-52h52v52h34v-30l34-26 34 26v30h50v-70h14l18-96 18 96h14v70h44v-40l30-24 30 24v40h60v-28h70v28h60v-44l32-24 32 24v44h110v160H0z"/></g>
+      <g fill="#ffb25e"><path d="M80 582h12v14H80zM176 570h10v13h-10zM268 588h12v13h-12zM506 580h12v14h-12zM622 592h10v11h-10zM742 582h12v14h-12z"/></g>
+      <!-- the hill and the house -->
+      <path fill="#1f050b" d="M600 760q170-40 270-150 70-84 210-96 170-8 230 70 60 60 130 70v106z"/>
+      <g fill="#14040a">
+        <path d="M968 534V392l-18 6 62-74 22 26v-60h-10l34-56 34 56h-10v40l24-28 76 90-22-6v148z"/>
+        <path d="M1160 534v-96l58-40 60 44v92zM1118 345v-97h20v97z"/>
+        <path d="M944 534v-52h42v52z"/>
+      </g>
+      <g fill="#ff3b2f"><path d="M1046 306q12-20 24 0v30h-24z"/></g>
+      <g fill="#ffb25e"><path d="M1000 410h22v36h-22zM1096 410h22v36h-22z"/></g>
+      <g stroke="#14040a" stroke-width="4"><path d="M1011 410v36M1000 428h22M1107 410v36M1096 428h22M1058 296v40"/></g>
+      <path fill="#2b0710" d="M1048 534v-62q14-18 28 0v62zM1200 470h24v30h-24z"/>
+      <path fill="none" stroke="#14040a" stroke-width="5" d="M880 598v-34M906 582v-36M932 566v-34M1300 580v-34M1330 606v-34M872 574l66-38M1292 556l46 32"/>
+      <!-- poles strung with lights -->
+      <g transform="translate(0 78)"><g stroke="#14040a" fill="none"><path stroke-width="11" d="M130 760V430M560 760V470"/><path stroke-width="8" d="M88 456h84M524 494h72"/><path stroke-width="2.5" d="M-20 440q60 40 112 16M168 456q170 92 360 38M592 494q150 70 330 60"/></g>
+      <g id="bulbs"><circle cx="30" cy="466" r="7" fill="#ff3b2f"/><circle cx="215" cy="481" r="7" fill="#ffc24a"/><circle cx="265" cy="499" r="7" fill="#ff3b2f"/><circle cx="318" cy="512" r="7" fill="#54b6c4"/><circle cx="372" cy="518" r="7" fill="#ffc24a"/><circle cx="426" cy="518" r="7" fill="#ff3b2f"/><circle cx="478" cy="511" r="7" fill="#54b6c4"/><circle cx="650" cy="520" r="7" fill="#ffc24a"/><circle cx="712" cy="538" r="7" fill="#ff3b2f"/><circle cx="776" cy="551" r="7" fill="#54b6c4"/></g></g>
+      <!-- bare trees in front -->
+      <g stroke="#0d0307" fill="none" stroke-linecap="round"><path stroke-width="22" d="M1392 770q-14-150 6-300"/><path stroke-width="10" d="M1396 590q-50-40-66-108M1396 540q34-40 38-104M1398 480q-26-46-20-110M1398 480q24-40 50-60"/><path stroke-width="5" d="M1346 520q-34-10-52-44M1334 494q4-36-10-60M1380 410q-24-20-28-52M1428 470q20-16 24-40"/><path stroke-width="16" d="M330 770q8-60-6-120"/><path stroke-width="7" d="M326 690q-30-20-40-58M326 668q26-20 32-54M324 652q-8-26 0-48"/></g>
+      <path fill="#0d0307" d="M0 700q200-40 420 4 300-40 560 14 260-40 460-10v52H0z"/>
+      <path fill="url(#fade)" d="M0 640h1440v120H0z"/>
+    </svg>
+    <svg class="drip" viewBox="0 0 1440 168" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path fill="#a30d16" d="M0 0h1440v26q-20 4-24 40-3 26-12 26t-12-26q-4-36-30-34-22 0-26 20-4 14-10 14t-10-14q-6-22-40-20-26 2-30 70-3 40-13 40t-13-40q-4-68-34-68-34-4-60 0-22 2-26 34-3 20-11 20t-11-20q-4-34-40-34-60-6-110 0-24 0-28 18-3 12-9 12t-9-12q-4-18-40-20-70-4-130 2-24 2-28 52-3 32-12 32t-12-32q-4-50-34-52-60-4-90 0-20 0-24 24-3 16-10 16t-10-16q-4-24-34-24-70-6-120 0-24 2-28 80-3 46-13 46t-13-46q-4-80-32-80-24-2-28 26-3 18-10 18t-10-18q-4-26-34-26-40-2-70 2Q0 30 0 24z"/></svg>
+    <div class="hero-text">
+      <h1>Stephen&nbsp;King, without the spoilers</h1>
+      <p>Find out what each book is, when it came out and how it begins. What happens after that stays in the dark.</p>
+      <button id="lucky" class="btn">Pick a book for me</button>
+    </div>
+  </header>
+  <main class="band">
+    <form id="controls" role="search">
+      <label>Search<input id="q" type="search" placeholder="Title, year or publisher" autocomplete="off"></label>
+      <label>Show<select id="show">
+        <option value="">Every book</option>
+        <option value="won">Award winners</option>
+        <option value="Richard Bachman">Written as Richard Bachman</option>
+        <option value="Written with">Written with someone else</option>
+        <optgroup label="Series" id="series"></optgroup>
+      </select></label>
+      <label>Sort by<select id="sort">
+        <option value="old">Oldest first</option><option value="new">Newest first</option>
+        <option value="az">Title, A to Z</option><option value="short">Shortest first</option><option value="long">Longest first</option>
+      </select></label>
+    </form>
+    <p id="count" role="status">Opening the shelf…</p>
+    <ul id="shelf"></ul>
+    <noscript><p>This site needs JavaScript to show the books.</p></noscript>
+  </main>
+  <section class="band rules" id="spoiler-rules">
+    <h2>What we keep in the dark</h2>
+    <div><h3>Always safe to read</h3><p>Title, year, publisher, page count, awards, series notes and a line or two about how the story begins.</p></div>
+    <div><h3>Only if you ask</h3><p>The names of characters and places. They sit behind a warning on each book, because even a name can give something away.</p></div>
+    <div><h3>Never shown</h3><p>Who kills whom, who survives, or any event that could spoil the story.</p></div>
+  </section>
+</div>
+<main id="book-view" class="band" hidden></main>
+<footer class="band"><p>An unofficial fan site, not connected to Stephen King or his publishers. Book facts come from the <a href="https://stephen-king-api.onrender.com/">Stephen King API</a>. The cover pictures and premises were made for this site.</p></footer>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
