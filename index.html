@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>King without spoilers</title>
-<meta name="claude:search" content="A dark, 1980s-horror-styled website for browsing Stephen King's novels without spoilers. A visitor searches, filters and sorts a shelf of illustrated paperback covers, opens a book for its facts, awards and a short premise, and can choose to reveal character and place names behind a warning. A book catalogue or fan library.">
+<meta name="claude:search" content="A dark, 1980s-horror-styled website for browsing Stephen King's novels without spoilers. A visitor searches, filters and sorts a bookshelf of illustrated spines, switches to a grid of covers, opens a book for its facts, awards and a short premise, and can choose to reveal character and place names behind a warning. A book catalogue or fan library.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Browse Stephen King's books: when they came out, how long they are, the awards they won and how they begin. No spoilers.">
 <meta name="theme-color" content="#14060a">
@@ -78,7 +78,10 @@
         <option value="az">Title, A to Z</option><option value="short">Shortest first</option><option value="long">Longest first</option>
       </select></label>
     </form>
-    <p id="count" role="status">Opening the shelf…</p>
+    <div class="bar">
+      <p id="count" role="status">Opening the shelf…</p>
+      <div class="views" role="group" aria-label="View"><button type="button" id="as-spines" aria-pressed="true">Shelf</button><button type="button" id="as-covers" aria-pressed="false">Covers</button></div>
+    </div>
     <ul id="shelf"></ul>
     <noscript><p>This site needs JavaScript to show the books.</p></noscript>
   </main>
